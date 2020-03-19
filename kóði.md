@@ -1,4 +1,4 @@
-# kóðinn // include the library code: #include <LiquidCrystal.h>
+`# kóðinn // include the library code: #include <LiquidCrystal.h>
 
 // initialize the library with the numbers of the interface pins LiquidCrystal lcd(12, 11, 5, 4, 3, 2);
 
@@ -45,4 +45,4 @@ for (int positionCounter = 0; positionCounter < 16; positionCounter++) {
 
 // delay at the end of the full loop:
 delay(1000);
-}
+}`
