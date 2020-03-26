@@ -8,3 +8,5 @@
 ### - það er bara hægt að birta 16 stafi annars fer þetta bara úr skjáinn og maður sér ekki textann lengur
 ## Afhverju þarf að stýra LCD1602 með nokkrum pinnum (4 eða 8) á sama tíma? útskýrðu!
 ### - því að allir pinnarnir eru með eigin hluti sem þeir gera til að þetta virki.
+
+[Kóði](https://github.com/larusarmann/Lcd-VESM/blob/master/Lcd.ino)
